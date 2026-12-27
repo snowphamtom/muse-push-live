@@ -1,0 +1,54 @@
+name: Bridge
+
+on:
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: '0 0 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate sources/index.json
+        run: |
+          python3 - << 'PY'
+          import os, json, hashlib, datetime
+          sources = []
+          for root, dirs, files in os.walk('.'):
+              if '.git' in root or 'sources' in root: continue
+              for f in files:
+                  path = os.path.join(root, f)[2:]
+                  if path.startswith('.github'): continue
+                  with open(os.path.join(root, f), 'rb') as fh:
+                      data = fh.read()
+                  sha = hashlib.sha256(data).hexdigest()
+                  lines = data.count(b'\n') + (1 if data and not data.endswith(b'\n') else 0)
+                  sources.append({
+                      "id": path.replace('/', '_'),
+                      "path": path,
+                      "sha256": sha,
+                      "lines": lines,
+                      "status": "MEASURED"
+                  })
+          out = {
+              "generated": datetime.datetime.utcnow().isoformat() + "Z",
+              "repo": "https://github.com/snowphamtom/muse-push-live",
+              "live": "https://snowphamtom.github.io/muse-push-live/",
+              "sources": sources
+          }
+          os.makedirs('sources', exist_ok=True)
+          with open('sources/index.json', 'w') as fh:
+              json.dump(out, fh, indent=2)
+          print(f"Generated {len(sources)} entries")
+          PY
+      - name: Commit index.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sources/index.json
+          git diff --staged --quiet || git commit -m "bridge: regenerate sources/index.json" && git push
