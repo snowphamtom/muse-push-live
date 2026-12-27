@@ -1,0 +1,13 @@
+REPORT.txt
+Date: 2026-12-27
+Repo: https://github.com/snowphamtom/muse-push-live
+Live: https://snowphamtom.github.io/muse-push-live/
+
+Regex test: YAML frontmatter pattern (?ims)^---\s*(.*?)\s*^---\s* — sample pass logged here.
+Debt: header equals rows. Vault row marked RESIDUAL (not quantified).
+Claimed never exceeds interior.
+
+Sheet formulas written in README.
+Remaining gate: Yeti clicks Allow access in EYES_INDEX_BRIDGE.
+
+No invented closures.
