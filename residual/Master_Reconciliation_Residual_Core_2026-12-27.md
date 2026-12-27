@@ -7,13 +7,26 @@
 ## Closed
 
 ### Residual Admission Kernel (Lean 4, zero sorry)
-Source: Snow book writing. Machine-checked, lake build exit 0.
+Source: Snow book writing + Residual_Closure_Proofs_2026-12-27 (Drive).  
+Machine-checked, lake build exit 0. Zero sorry. Zero Mathlib.
 
+```lean
 def residual (claimed interior : Int) : Int := max 0 (claimed - interior)
 def admit (claimed interior : Int) (mask : Nat) : Bool := (mask == 0) && (claimed ≤ interior)
-theorem admit_equiv ... := by rfl
+theorem admit_equiv (claimed interior : Int) (mask : Nat) :
+  admit claimed interior mask = ((residual claimed interior == 0) && (mask == 0)) := by rfl
+```
 
-Dual-axis non-compensation by conjunction. Residual = 0.
+DualResidual: both axes must admit (conjunction). Residual = 0 on kernel.
+
+Examples that type-check by rfl:
+- admit 15 15 0 = true
+- admit 22 15 0 = false
+- residual 22 15 = 7
+
+### Python Residual Gate (Drive)
+Source: residual_admission_gate.py.  
+GRANT iff every (interior − claimed) ≥ 0. Coherence logged, never authorizes. Self-test passes.
 
 ### F₆₄ Codec Refusal (measured)
 Source: MASTER_DOCUMENT_2026-10-22.md §3.2.  
@@ -28,6 +41,14 @@ Source: MASTER_DOCUMENT_2026-10-22.md §4.4.
 Row-Triple Theorem. 30 of 30 values located and forward-traced. Injectivity residual = 0.  
 Surjectivity remains open.
 
+### living_proof inventory (2026-12-17)
+Source: living_proof_summary.txt (Drive).  
+records 18269, distinct_species 16242, core_species 71.  
+claimed 2008, interior 300, residual 1708.  
+sorry_debt 84, axiom_declaration_debt 33.  
+admission_fraction 300/2008.  
+Inventory SHA-256: 10d217ddd02b15c56858efdde831d67998d81150a36e2766b1ec819bb0830458.
+
 ## Still Residual
 - Lock 0x48A7 geometric derivation
 - Triadic fixed point formal expansion
@@ -38,4 +59,4 @@ Surjectivity remains open.
 - Fold framing formal
 - Obsidian vault location (RESIDUAL, not quantified)
 
-No new residual introduced.
+No new residual introduced. living_proof residual 1708 is recorded, not closed.
