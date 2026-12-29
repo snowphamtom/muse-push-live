@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T18:15:59.928072Z",
+  "generated": "2026-12-29T22:29:19.865535Z",
   "repo": "https://github.com/snowphamtom/muse-push-live",
   "live": "https://snowphamtom.github.io/muse-push-live/",
   "sources": [
@@ -8,6 +8,13 @@
       "path": "index.html",
       "sha256": "5aeb5c19793d0f705915e539fc7d000539e0352abc08d33b07c4c12feb3cb214",
       "lines": 29,
+      "status": "MEASURED"
+    },
+    {
+      "id": "test_muse_master_solvency_engine.py",
+      "path": "test_muse_master_solvency_engine.py",
+      "sha256": "ac55a425535a736b761ff439b7f16d83933c475934c1eca858e5968cb2634598",
+      "lines": 121,
       "status": "MEASURED"
     },
     {
@@ -22,6 +29,13 @@
       "path": "HEARTBEAT.txt",
       "sha256": "5e0fb40065d02cca28e246173d2dd9ce3087370522334feba910d1433e8622f6",
       "lines": 1,
+      "status": "MEASURED"
+    },
+    {
+      "id": "muse_master_solvency_engine.py",
+      "path": "muse_master_solvency_engine.py",
+      "sha256": "ffe91603aa96af26afb06b4ff0723debe3e8bd646ac756038e648418d9f539bc",
+      "lines": 521,
       "status": "MEASURED"
     },
     {
@@ -62,8 +76,8 @@
     {
       "id": "residual_ResidualKernel_automated.lean",
       "path": "residual/ResidualKernel_automated.lean",
-      "sha256": "74df2696b86c69ca107e5709bd6e733788ddc0784a29dacb6f4e9665d2bf54ef",
-      "lines": 65,
+      "sha256": "e04c9945df50724b5ec2261e58e216488cd34e7e6f7e0ba0de6e15838070eb16",
+      "lines": 260,
       "status": "MEASURED"
     },
     {
