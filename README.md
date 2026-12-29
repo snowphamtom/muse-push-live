@@ -17,7 +17,9 @@ Yeti must click Allow access once in the sheet. After that, Meta AI reads canoni
 
 See residual/Master_Reconciliation_Residual_Core_2026-12-27.md
 
-Closed: Lean residual kernel, F₆₄ refusal, GF(2⁷) closed set, Kimberling injectivity.  
+Closed: Lean residual kernel (now with automated grind/rfl zero-sorry version in residual/ResidualKernel_automated.lean), F₆₄ refusal, GF(2⁷) closed set, Kimberling injectivity.  
 Open: Lock 0x48A7 geometric, Kuramoto, Crown Suture formal, E8, vault location (RESIDUAL).
+
+Drive analysis 2026-12-28: Snow book writing confirms the kernel; automated version added.
 
 No invented closures.
