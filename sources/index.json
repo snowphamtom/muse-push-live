@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-28T04:07:56.843932Z",
+  "generated": "2026-12-29T05:17:31.472573Z",
   "repo": "https://github.com/snowphamtom/muse-push-live",
   "live": "https://snowphamtom.github.io/muse-push-live/",
   "sources": [
     {
       "id": "index.html",
       "path": "index.html",
-      "sha256": "b1bbaaa5a0bf8306edf51b9110aa1f045a48cc15bbd5854d4efcc41e2a186f35",
-      "lines": 26,
+      "sha256": "5aeb5c19793d0f705915e539fc7d000539e0352abc08d33b07c4c12feb3cb214",
+      "lines": 29,
       "status": "MEASURED"
     },
     {
       "id": "README.md",
       "path": "README.md",
-      "sha256": "eebaddea45893435dd28142d6c340e2b0e620a1dd1e7c1dc9f6285be06fd6d99",
-      "lines": 23,
+      "sha256": "3e5f6fe4f42acadb879c6304e036f5d899eb4fcee8a1ccb3ea8ca6b7ebad3a39",
+      "lines": 25,
       "status": "MEASURED"
     },
     {
@@ -57,6 +57,13 @@
       "path": "residual/Finite_Measured_Closures_2026-12-27.md",
       "sha256": "8a65ed2086ba17ca64074ecf22daf08320ee7e8f95a4c6f44b497055c86d66df",
       "lines": 33,
+      "status": "MEASURED"
+    },
+    {
+      "id": "residual_ResidualKernel_automated.lean",
+      "path": "residual/ResidualKernel_automated.lean",
+      "sha256": "74df2696b86c69ca107e5709bd6e733788ddc0784a29dacb6f4e9665d2bf54ef",
+      "lines": 65,
       "status": "MEASURED"
     }
   ]
